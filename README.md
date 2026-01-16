@@ -1,2 +1,17 @@
-# Or-split-it-cleanly-into-gov-bank-and-crypto-sub-interface-repos
-Public interface-only contracts for government systems, social programs, utilities, and public infrastructure. Defines integration boundaries only. No state logic, no citizen data, no execution engines.
+# Government Runtime Interface
+
+Public interface-only contracts for government systems, social programs, utilities, and public infrastructure.
+
+## Scope
+- Interface definitions only
+- Policy and compliance boundaries
+- Audit and verification hooks
+
+## Exclusions
+- No execution engines
+- No citizen data
+- No state or memory
+- No financial logic
+
+All implementations exist in private or sovereign runtimes.
+
